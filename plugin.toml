@@ -1,0 +1,19 @@
+name = "telegram_stickers"
+version = "1.0.0"
+description = "收藏 Telegram 贴纸到系统表情包库，在私聊和群聊中按描述发送。"
+author = "momomiso"
+license = "MIT"
+repo = "https://github.com/momomiso/neobot-plugin-telegram-stickers"
+branch = "main"
+tags = ["telegram", "stickers", "emoji"]
+dependencies = ["telegram==3.2.0"]
+python_dependencies = ["pydantic>=2,<3", "httpx>=0.27,<0.29", "Pillow>=10", "rlottie-python>=1.3.8,<2", "imageio-ffmpeg>=0.6,<1"]
+hot_reload = true
+config_hot_reload = false
+
+[config]
+sticker_import_users = []
+
+[sdk]
+version = 1
+contract = "plugin.contract.json"

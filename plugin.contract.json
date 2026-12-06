@@ -1,0 +1,25 @@
+{
+  "actions": [],
+  "config": {
+    "properties": {
+      "sticker_import_users": {
+        "description": "允许导入贴纸和修改描述的 Telegram 数字用户 ID；空数组允许所有用户。",
+        "items": {
+          "type": "integer"
+        },
+        "title": "Sticker Import Users",
+        "type": "array"
+      }
+    },
+    "title": "Config",
+    "type": "object"
+  },
+  "guides": [],
+  "plugin": {
+    "description": "收藏 Telegram 贴纸到系统表情包库，在私聊和群聊中按描述发送。",
+    "name": "telegram_stickers",
+    "version": "1.0.0"
+  },
+  "resources": [],
+  "schema_version": 1
+}
