@@ -34,7 +34,3 @@ Telegram 的自动选图适用于前置插件的 `chat` 模式。模型可选图
 ```toml
 sticker_import_users = [123456789]
 ```
-
-## 开发验证
-
-在已安装 NeoBot 和本插件 Python 依赖的环境中执行 `python -m pytest tests`。将环境变量 `TELEGRAM_PLUGIN_PATH` 指向原版 Telegram 插件 3.2.0 的源码目录，即可同时运行双插件的安装、消息路由、停用与重载测试。测试使用模拟 Telegram 网络连接。
